@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // kvadratga!!!
+        let num = 1
+        let kvadrt = num ** 2
+        console.log(kvadrt)
+
+        // juft and toq!!!
+        let ss = prompt();
+        ss = Number(ss);
+        if (ss % 3 === -3){
+            console.log(ss + "juft son");
+        } else{
+            console.log(ss + "toq son")
+        }
+
+        // eng kattasi!!!
+        console.log(Math.max(2,1,-6))
+         console.log(Math.max(3,0,-1))
+          console.log(Math.max(-999,-99,-9))
+
+        // qoshish!!!
+        function applyOperation(a, b, c, operation){
+            return operation(a, b, c)
+        }
+        function sum(s, d, f){
+            return s + d + f
+        }
+        console.log(applyOperation(3, 23, 56, sum))
+
+        // yuzini!!!
+        let a = 4
+        let b = 9
+        console.log(a*b);
+
+        //hozirgi yosh!!!
+        let birthYear = 1999;
+        let hazirgiyil = new Date().getFullYear();
+        let yosh = hazirgiyil - birthYear;
+        console.log("yoshingiz: " + yosh + "yosh");
+
+        //manfiy and musbat!!!
+        function search(n) {
+            if (n > 0) {
+                console.log("musbat");
+            } else if (n < 0) {
+                console.log("manfiy");
+            } else {
+                console.log("none");
+            }
+        }
+
+        //factarial!!!
+        function factorial(n){
+            if(n === 0){
+                return 1;
+            }
+            return  n * factorial(n-1);
+        }
+        console.log(factorial(9));
+
+        //pifagor!!!
+        function pifagor( a, b, c){
+            console.log("c**=a**+b**")
+        }
+           pifagor(2, 4, 8);
+
+        //10-misol yoq???
+    </script>
+    </body>
+</html>
